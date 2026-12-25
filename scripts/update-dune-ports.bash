@@ -38,6 +38,10 @@ PORT_DEPENDENCIES[dune-grid-glue]="dune-grid"
 PORT_DEPENDENCIES[dune-istl]="dune-common"
 PORT_DEPENDENCIES[dune-localfunctions]="dune-geometry"
 PORT_DEPENDENCIES[dune-testtools]="dune-common"
+# dune-vtk picks up zlib with an optional find_package and enables compressed
+# output if it is there. Depend on it explicitly, so that the result does not
+# depend on what is installed on the build machine.
+PORT_DEPENDENCIES[dune-vtk]="dune-grid dune-localfunctions zlib"
 
 # Define features and their dependencies
 declare -A PORT_FEATURES

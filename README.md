@@ -40,6 +40,7 @@ Put a `vcpkg-configuration.json` next to your `vcpkg.json`:
         "dune-localfunctions",
         "dune-testtools",
         "dune-uggrid",
+        "dune-vtk",
         "gmp",
         "gmsh",
         "lapack-reference",
@@ -268,6 +269,7 @@ branch** (i.e. 2.10.x plus accumulated bugfixes), not the exact `v2.10.0` tags.
 | dune-grid-glue | `dune-mirrors/dune-grid-glue` | `releases/2.10` HEAD |
 | dune-alugrid | `dune-mirrors/dune-alugrid` | `releases/2.10` HEAD, **rewritten hash** (see below) |
 | dune-uggrid | `dune-mirrors/dune-uggrid` | `releases/2.10` HEAD |
+| dune-vtk | `dune-mirrors/dune-vtk` | `releases/2.10` HEAD |
 | dune-testtools | `dune-community/dune-testtools` | community fork |
 
 Every module is sourced from GitHub mirrors (`dune-mirrors/*`,
