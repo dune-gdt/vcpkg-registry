@@ -52,6 +52,10 @@
       "baseline": "2.10",
       "port-version": 0
     },
+    "dune-vtk": {
+      "baseline": "2.10",
+      "port-version": 0
+    },
     "gmp": {
       "baseline": "6.3.0",
       "port-version": 3

@@ -1,0 +1,25 @@
+{
+  "name": "dune-vtk",
+  "version": "2.10",
+  "description": "DUNE module dune-vtk, pinned to a git commit",
+  "homepage": "https://github.com/dune-mirrors/dune-vtk.git",
+  "dependencies": [
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    },
+    {
+      "name": "dune-grid"
+    },
+    {
+      "name": "dune-localfunctions"
+    },
+    {
+      "name": "zlib"
+    }
+  ]
+}
