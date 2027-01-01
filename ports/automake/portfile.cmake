@@ -12,6 +12,7 @@ vcpkg_download_distfile(
   ARCHIVE
   URLS
   "https://ftp.gnu.org/gnu/automake/automake-${VERSION}.tar.xz"
+  "https://ftpmirror.gnu.org/gnu/automake/automake-${VERSION}.tar.xz"
   FILENAME
   "automake-${VERSION}.tar.xz"
   SHA512
