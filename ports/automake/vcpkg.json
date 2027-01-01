@@ -1,6 +1,7 @@
 {
   "name": "automake",
   "version": "1.18.1",
+  "port-version": 1,
   "description":
     "GNU Automake, a tool for automatically generating Makefile.in files compliant with the GNU Coding Standards",
   "homepage": "https://www.gnu.org/software/automake/",

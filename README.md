@@ -156,7 +156,8 @@ checkout at the consumer's `default-registry` baseline.
 `libtirpc` and `alberta` build with `vcpkg_configure_make`, which needs the GNU
 autotools. To avoid depending on whatever happens to be installed on the build
 machine, the following ports pin current upstream releases (downloaded from
-`ftp.gnu.org` and verified by SHA-512):
+`ftp.gnu.org`, or from `ftpmirror.gnu.org` if that fails, and verified by
+SHA-512):
 
 | Port | Version | Notes |
 |------|---------|-------|
@@ -190,14 +191,15 @@ that the CI runners already ship, so they don't wire anything up. `mpfr` is the
 port that actually needs these tools: it autoreconfs and its `configure.ac` uses
 an autoconf-archive (`AX_*`) macro that is **not** present on the runners. It is
 kept here as a copy of the upstream port (`dll.patch`, `src-only.patch`, `usage`
-verbatim) with two changes to `portfile.cmake` and `vcpkg.json`: the four
-autotools added as `host` dependencies, and a block before `vcpkg_make_configure`
+verbatim) with three changes to `portfile.cmake` and `vcpkg.json`: the four
+autotools added as `host` dependencies, a block before `vcpkg_make_configure`
 that prepends the tool `bin` dirs to `PATH` and points `ACLOCAL_PATH` at the
-installed `share/*/aclocal` dirs. Without this, `mpfr` falls back to the build
+installed `share/*/aclocal` dirs, and `ftpmirror.gnu.org` as an additional
+download URL. Without the autotools changes, `mpfr` falls back to the build
 machine's system autotools and fails on runners that lack `autoconf-archive`.
 When a consumer bumps its vcpkg baseline, re-sync the patches/usage from
 upstream if they changed, and re-check that the upstream `portfile.cmake` still
-matches apart from the autotools wiring block.
+matches apart from the autotools wiring block and the additional URL.
 
 To bump a version: update `version` in the port's `vcpkg.json`, the URL/SHA-512
 in its `portfile.cmake` (`sha512sum` of the new `.tar.xz`), and rebuild.

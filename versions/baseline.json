@@ -6,15 +6,15 @@
     },
     "autoconf": {
       "baseline": "2.73",
-      "port-version": 0
+      "port-version": 1
     },
     "autoconf-archive": {
       "baseline": "2024.10.16",
-      "port-version": 0
+      "port-version": 1
     },
     "automake": {
       "baseline": "1.18.1",
-      "port-version": 0
+      "port-version": 1
     },
     "dune-alugrid": {
       "baseline": "2.10",
@@ -74,11 +74,11 @@
     },
     "libtool": {
       "baseline": "2.5.4",
-      "port-version": 0
+      "port-version": 1
     },
     "mpfr": {
       "baseline": "4.2.2",
-      "port-version": 1
+      "port-version": 2
     },
     "pybind11": {
       "baseline": "2.13.6",

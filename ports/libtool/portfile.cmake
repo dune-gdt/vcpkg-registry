@@ -11,6 +11,7 @@ vcpkg_download_distfile(
   ARCHIVE
   URLS
   "https://ftp.gnu.org/gnu/libtool/libtool-${VERSION}.tar.xz"
+  "https://ftpmirror.gnu.org/gnu/libtool/libtool-${VERSION}.tar.xz"
   FILENAME
   "libtool-${VERSION}.tar.xz"
   SHA512

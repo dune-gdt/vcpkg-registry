@@ -9,6 +9,7 @@ vcpkg_download_distfile(
   ARCHIVE
   URLS
   "https://ftp.gnu.org/gnu/autoconf-archive/autoconf-archive-${VERSION}.tar.xz"
+  "https://ftpmirror.gnu.org/gnu/autoconf-archive/autoconf-archive-${VERSION}.tar.xz"
   FILENAME
   "autoconf-archive-${VERSION}.tar.xz"
   SHA512
